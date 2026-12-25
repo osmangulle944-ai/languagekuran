@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/ 'sha256-yYWOni9GbjWU7AD9RrqbFZay0S32qaggUI7A5cBJHo4=' 'sha256-UVvKwl6UJBBFUDarCSpWGXDv3bULPoBDqEWWTLvlsXk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://flagcdn.com; media-src 'self' https://download.quranicaudio.com https://verses.quran.com https://audio.qurancdn.com https://mirrors.quranicaudio.com; connect-src 'self' https://api.quran.com https://translate.googleapis.com https://geocoding-api.open-meteo.com https://tiles.openfreemap.org; worker-src blob:; child-src blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/ 'sha256-UVvKwl6UJBBFUDarCSpWGXDv3bULPoBDqEWWTLvlsXk=' 'sha256-p5OabkzR9XRQw+uYzDsVUDzZMWQZWSltKX2pnqZ2kuo='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://flagcdn.com; media-src 'self' https://download.quranicaudio.com https://verses.quran.com https://audio.qurancdn.com https://mirrors.quranicaudio.com; connect-src 'self' https://api.quran.com https://translate.googleapis.com https://geocoding-api.open-meteo.com https://tiles.openfreemap.org; worker-src blob:; child-src blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Quran · LanguageKuran</title>
 <meta name="description" content="The Holy Quran: surahs, juz, Arabic text, translations and recitations — in 120 languages.">
@@ -26,11 +26,11 @@
 <link rel="preconnect" href="https://api.quran.com" crossorigin>
 <link rel="preload" as="image" href="assets/poster.webp" fetchpriority="high">
 <link rel="preload" as="image" href="assets/ikra.webp">
-<style>:root{color-scheme:only light}html{background:#fbf7f1}.video-hero{background:#f8ded0 url(data:image/webp;base64,UklGRrYCAABXRUJQVlA4IKoCAADwEgCdASpgAEAAPmEmjUUkIiEaqoUAQAYEoAw2clkrbTRRBS11SyZJrYz7i9Q+H2GPgiRjHuOZxhCEEDd6OvO8CWLWqEyu24hDUGeRoOHmmrWMKlXbuGsNonkzLJM2ZA61Hyx+XILFv5YgD9423D0mHnlAkttVnVS9wVld1HFmmzpG75m1VOU+3M+IuXdDeOgdK4/bTaeP+m+0xQYqu6AAAP72Q/3HKUa45EelGnwZXGn+1PGEB1bVrP5ohzVTi1dCJsQyG3PL0trtgyIGhEVOzcB1QCMAkhwJzwX1eoV8PrYi6lShMqtghe4B690GLwwUomw+sab0JFRkvOHLLjn6jYZy3sc5O3ZCyXVyw/AJKNRrchGlNp/MjYhS6ddiRFBbxdRgneowJZN8cZz0V6Wm+mY4Vwsg8kP+Tf3XV6q5HJpPJPgZwUxco5j5/fcEMdtzsDSzGcUx5cA0dEVnzyMj2wDNnOAMkmyfMzLJKP8ARw/vZ38BtZWJ3tF6EGhDhefugqmACVen0FxI+ktKV0HsoWD9FthiPm6RSF8Aq+7UggEV27GfQvaVa+c9P0LiGRw6i5EQiYfx5+S5ygYv0+0iDvZKhfHMMj8mHMxdksvHbofodh5hNfepfKEUIz7Igfeo6qqHcKkcG6VCjq3v8gIbgb6uoPmFUUuhH78W2J1JWGPHitvTQCxyRp9Z/i63U+PUSd+bKZiTglpGs3NPsZS6gN09Si2+HysJsb1L7PFyArUJScdyL50479HjK6/rouSCG3Rld4gFypmTbYnXNCIbLLz70xAYfIK3GuB3BTcZkys5FONfOZ1vA04yxPblB7nNgnKr4ASSOPHSenTC80GPZ4zfjSbXEc9dgGC7K7RYN56xmDDRpvu6WyHz4n+d57ITb/1NeIL0GAAA) center/cover no-repeat}.video-hero video{opacity:0;transition:opacity .7s ease}.video-hero.on video{opacity:1}.ayet-akis{background:#8a9a78 url(data:image/webp;base64,UklGRrACAABXRUJQVlA4IKQCAADwEQCdASpIAEEAPlkkjEUjoiEcy5wAOAWEsYBkhB8psICn2AY/SfO2z6LNii6hfDvg4wFdePgRzJbJNw57pdCCHhsU9cMk2cjQbjFG3e/80xdKjCc+URHBbIDDiJxWX2O/h4MI9YCevkxtA38MeR9SoNXw4cCw8b7UJCIxKH3HsnD3qMgDiEyVWVBHzTUpasp0Ezt1KXPkAAD+5i7IumgzKK0tOHW8fZV2BPNPosJ//w1BNi6cjetjnz7U/tZtD4agRL/w5wT7Ei9cdDVzob7/W2G7JsHH/AkMYGt69GbuocgHODIpH2fskSWYDLNHcZti2yTuQZI7TeY+87FEhG/bz/K+Ksaa5PQYYtJcYC7FJ0gWwZ3bJ21qz+yHC7KbbE1A7Ggel2+Ivmhv6VF2maYtPjPZuXEYsSRVMBWVzxRNo5xajdkUIIgFQHTK756XyecVfl6tj99aheZ8lpk7nL9iSGAwSXSVkljnBI3vv/ZgZNmeUZBQP76r41c335huyHFPRBa0diQzZ5ZoT50E6FZVNd93SMIPYBa4RoOktDM2BC2VBIycxbWUKfuvfwrAhEwcHnZarBJ34m99G9F40I7z4SzZ6DOG04q54Hw/2jzupkO3cMn3qxWBGExQKO9gM78VZGqs/Xm37/F3WJRinz9qor/q6VhxtbwqXHS21xVfreBIfJJuyq9r7K5KL1kFwLgUK1OaTEehhtZC6hLu4VIcI6CNJ1GRUqrnSmpwsH8XLl1jAnZH4zjPLqMdej/0Htqt8Y5ZLEZoiaLhvXtHnxH5sPnpikZoDj3EkYETFzDS3PyqgRl16aioJNRjpNB9RPDdzrI/LAszY2vLjyfdm9jy/i7jb3ftKaEI8fIRElmsq5+gK/nyFf00EvC3oWn9XhTiAAAA) center/cover no-repeat}</style>
+<style>:root{color-scheme:only light}html{background:#fbf7f1}.video-hero{background:#f8ded0 url(data:image/webp;base64,UklGRrYCAABXRUJQVlA4IKoCAADwEgCdASpgAEAAPmEmjUUkIiEaqoUAQAYEoAw2clkrbTRRBS11SyZJrYz7i9Q+H2GPgiRjHuOZxhCEEDd6OvO8CWLWqEyu24hDUGeRoOHmmrWMKlXbuGsNonkzLJM2ZA61Hyx+XILFv5YgD9423D0mHnlAkttVnVS9wVld1HFmmzpG75m1VOU+3M+IuXdDeOgdK4/bTaeP+m+0xQYqu6AAAP72Q/3HKUa45EelGnwZXGn+1PGEB1bVrP5ohzVTi1dCJsQyG3PL0trtgyIGhEVOzcB1QCMAkhwJzwX1eoV8PrYi6lShMqtghe4B690GLwwUomw+sab0JFRkvOHLLjn6jYZy3sc5O3ZCyXVyw/AJKNRrchGlNp/MjYhS6ddiRFBbxdRgneowJZN8cZz0V6Wm+mY4Vwsg8kP+Tf3XV6q5HJpPJPgZwUxco5j5/fcEMdtzsDSzGcUx5cA0dEVnzyMj2wDNnOAMkmyfMzLJKP8ARw/vZ38BtZWJ3tF6EGhDhefugqmACVen0FxI+ktKV0HsoWD9FthiPm6RSF8Aq+7UggEV27GfQvaVa+c9P0LiGRw6i5EQiYfx5+S5ygYv0+0iDvZKhfHMMj8mHMxdksvHbofodh5hNfepfKEUIz7Igfeo6qqHcKkcG6VCjq3v8gIbgb6uoPmFUUuhH78W2J1JWGPHitvTQCxyRp9Z/i63U+PUSd+bKZiTglpGs3NPsZS6gN09Si2+HysJsb1L7PFyArUJScdyL50479HjK6/rouSCG3Rld4gFypmTbYnXNCIbLLz70xAYfIK3GuB3BTcZkys5FONfOZ1vA04yxPblB7nNgnKr4ASSOPHSenTC80GPZ4zfjSbXEc9dgGC7K7RYN56xmDDRpvu6WyHz4n+d57ITb/1NeIL0GAAA) center/cover no-repeat}.ayet-akis{background:#8a9a78 url(data:image/webp;base64,UklGRrACAABXRUJQVlA4IKQCAADwEQCdASpIAEEAPlkkjEUjoiEcy5wAOAWEsYBkhB8psICn2AY/SfO2z6LNii6hfDvg4wFdePgRzJbJNw57pdCCHhsU9cMk2cjQbjFG3e/80xdKjCc+URHBbIDDiJxWX2O/h4MI9YCevkxtA38MeR9SoNXw4cCw8b7UJCIxKH3HsnD3qMgDiEyVWVBHzTUpasp0Ezt1KXPkAAD+5i7IumgzKK0tOHW8fZV2BPNPosJ//w1BNi6cjetjnz7U/tZtD4agRL/w5wT7Ei9cdDVzob7/W2G7JsHH/AkMYGt69GbuocgHODIpH2fskSWYDLNHcZti2yTuQZI7TeY+87FEhG/bz/K+Ksaa5PQYYtJcYC7FJ0gWwZ3bJ21qz+yHC7KbbE1A7Ggel2+Ivmhv6VF2maYtPjPZuXEYsSRVMBWVzxRNo5xajdkUIIgFQHTK756XyecVfl6tj99aheZ8lpk7nL9iSGAwSXSVkljnBI3vv/ZgZNmeUZBQP76r41c335huyHFPRBa0diQzZ5ZoT50E6FZVNd93SMIPYBa4RoOktDM2BC2VBIycxbWUKfuvfwrAhEwcHnZarBJ34m99G9F40I7z4SzZ6DOG04q54Hw/2jzupkO3cMn3qxWBGExQKO9gM78VZGqs/Xm37/F3WJRinz9qor/q6VhxtbwqXHS21xVfreBIfJJuyq9r7K5KL1kFwLgUK1OaTEehhtZC6hLu4VIcI6CNJ1GRUqrnSmpwsH8XLl1jAnZH4zjPLqMdej/0Htqt8Y5ZLEZoiaLhvXtHnxH5sPnpikZoDj3EkYETFzDS3PyqgRl16aioJNRjpNB9RPDdzrI/LAszY2vLjyfdm9jy/i7jb3ftKaEI8fIRElmsq5+gK/nyFf00EvC3oWn9XhTiAAAA) center/cover no-repeat}</style>
 <script>(function(){var s=document.createElement("link");s.rel="stylesheet";s.href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Amiri+Quran&family=Amiri:wght@400;700&display=swap";document.head.appendChild(s);})();</script>
-<noscript><style>.video-hero video{opacity:1}</style><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Amiri+Quran&family=Amiri:wght@400;700&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="style.css?v=10">
-<link rel="stylesheet" href="kuran.css?v=10">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Amiri+Quran&family=Amiri:wght@400;700&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="kuran.css?v=11">
 <link rel="stylesheet" href="qibla.css?v=6">
 <link rel="stylesheet" href="mosque.css?v=1">
 <link rel="stylesheet" href="vakit.css?v=11">
@@ -71,7 +71,7 @@
 </div>
 
 <section class="video-hero">
-  <video id="intro" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="assets/poster.webp">
+  <video id="intro" src="assets/intro.mp4?v=5" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="auto" poster="assets/poster.webp">
   </video>
   <div id="pv" class="pv notranslate" translate="no" role="group" hidden>
     <p class="pv-ezan" role="status" hidden><i aria-hidden="true"></i><span class="pv-ezan-t"></span></p>
@@ -88,7 +88,18 @@
     <span class="kf-hero-tag" data-i18n="kf_title">Explore</span>
   </button>
 </section>
-<script>(function () { var v = document.getElementById('intro'), h = v.parentNode, d = 0, vis = true, ev = ['pointerdown', 'touchend', 'keydown', 'scroll']; function on() { if (!d) { d = 1; h.classList.add('on'); start(); } } function tap() { go(); } function arm(x) { ev.forEach(function (n) { window[x + 'EventListener'](n, tap, { passive: true }); }); } function go() { if (!v.src) return; if (vis && !document.hidden) { var p = v.play(); if (p && p.catch) p.catch(function () { arm('add'); }); } else v.pause(); } v.muted = v.defaultMuted = true; v.addEventListener('playing', function () { arm('remove'); }); v.addEventListener('canplay', function () { if (v.paused) go(); }); function start() { if (!v.src) { v.src = 'assets/intro.mp4?v=4'; go(); } } addEventListener('load', start); addEventListener('pageshow', go); var i = new Image(); i.src = 'assets/poster.webp'; if (i.decode) i.decode().then(on, on); else { i.onload = i.onerror = on; } setTimeout(on, 5000); document.addEventListener('visibilitychange', go); if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { vis = e[e.length - 1].isIntersecting; go(); }).observe(h); })();</script>
+<script>(function () {
+  /* Açılış videosu: kendiliğinden başlar. Telefon izin vermezse (güç tasarrufu, uygulama içi tarayıcı) aynı görüntünün hareketli resmi gösterilir. */
+  var v = document.getElementById('intro'), ev = ['touchend', 'click', 'keydown'], last = 0, still = 0, img = null;
+  v.muted = v.defaultMuted = true;
+  function play() { try { var p = v.play(); if (p && p.catch) p.catch(function (e) { if (e && e.name === 'NotAllowedError') backup(); }); } catch (e) { backup(); } }
+  function backup() { if (img) return; img = new Image(); img.className = 'intro-yedek'; img.alt = ''; img.onload = function () { if (img) v.insertAdjacentElement('afterend', img); }; img.onerror = function () { img = null; }; img.src = 'assets/intro.webp?v=1'; }
+  function moving() { still = 0; if (img) { img.remove(); img = null; } }
+  function seen() { var r = v.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight; }
+  setInterval(function () { var t = v.currentTime; if (t !== last) { last = t; moving(); return; } if (!seen()) return; still++; if (v.paused) play(); if (still >= 3) backup(); }, 1000);
+  ev.forEach(function (n) { addEventListener(n, function () { if (v.paused) play(); }, { passive: true }); });
+  addEventListener('pageshow', play); v.addEventListener('error', backup); play();
+})();</script>
 
 <section id="ayet-akis" class="ayet-akis notranslate" translate="no">
   <div class="ak-stone">
@@ -173,7 +184,7 @@
         <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
       </button>
     </form>
-    <div class="kf-head"><span class="kf-mark" aria-hidden="true">۞</span><b id="kf-name" data-i18n="kf_title">Explore</b><span class="kf-note" data-i18n="kf_hint"></span></div>
+    <div class="kf-head"><span class="kf-mark" aria-hidden="true">۞</span><b id="kf-name" data-i18n="kf_title">Explore</b><span class="kf-note" data-i18n="kf_hint"></span><button id="kf-lib" class="kf-libbtn" type="button" aria-label="Library">📚</button></div>
     <div id="kf-log" class="kf-log" aria-live="polite"></div>
   </div>
 </div>
@@ -270,7 +281,7 @@
 </div>
 
 <script defer src="lang.js?v=8"></script>
-<script defer src="kuran.js?v=22"></script>
+<script defer src="kuran.js?v=24"></script>
 <script defer src="qibla.js?v=7"></script>
 <script defer src="mosque.js?v=4"></script>
 <script defer src="vakit.js?v=13"></script>
